@@ -1,0 +1,11 @@
+<svg width="240" height="72" viewBox="0 0 240 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lightWord" x1="12" y1="8" x2="230" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b3b3b"/>
+      <stop offset="0.45" stop-color="#444444"/>
+      <stop offset="0.65" stop-color="#a26dff"/>
+      <stop offset="1" stop-color="#ff73d4"/>
+    </linearGradient>
+  </defs>
+  <text x="10" y="54" font-family="Space Grotesk, 'Sora', 'Segoe UI', sans-serif" font-size="46" font-weight="700" fill="url(#lightWord)">Luvia</text>
+</svg>
